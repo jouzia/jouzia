@@ -4,9 +4,15 @@
   <img src="./assets/github-banner.gif" width="100%" alt="Shaik Jouzia Afreen H animated profile banner">
 </p>
 
-<h1 align="center">Shaik Jouzia Afreen H</h1> 
+<h1 align="center">Shaik Jouzia Afreen H <img src="./assets/spark.svg" width="32" height="32" alt="" /></h1> 
 
 <p align="center"><strong>BCA Student · Applied AI Research · Software Engineering</strong></p>
+<p align="center">
+  <a href="https://github.com/jouzia">
+    <img alt="Applied AI research. Building useful systems. Measuring what matters." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3200&pause=1000&color=60A5FA&center=true&vCenter=true&width=760&height=42&lines=Applied+AI+research.;Building+useful+systems.;Measuring+what+matters." />
+  </a>
+</p>
+
 
 <p align="center">I investigate how AI systems behave, build software around practical problems, and document what the evidence actually supports.</p>
 
@@ -31,7 +37,7 @@ I value reproducible experiments, clear limitations, and honest reporting. Ongoi
 
 ---
 
-# Research
+# Research <img src="./assets/pulse.svg" width="30" height="30" alt="" />
 
 These repositories document independent research projects. They are not presented as peer-reviewed publications.
 
@@ -70,7 +76,7 @@ Investigates whether a lightweight prompt-feature router generalizes across benc
 
 ---
 
-# Engineering Projects
+# Engineering Projects <img src="./assets/project-flow.svg" width="30" height="30" alt="" />
 
 These projects focus on implementing AI applications, developer tools, and software systems. Their maturity and runtime verification vary by repository; see each project's README for its current status.
 
@@ -115,7 +121,7 @@ A Next.js experiment focused on component-based web development and modern UI im
 - Efficient AI systems and inference cost
 - Sustainability and net-water impact of AI infrastructure
 
-## Technical Toolkit
+## Technical Toolkit <img src="./assets/orbit.svg" width="30" height="30" alt="" />
 
 **Languages:** Python · JavaScript · TypeScript · Java · HTML · CSS
 
@@ -128,6 +134,18 @@ A Next.js experiment focused on component-based web development and modern UI im
 **Tools:** Git · GitHub · GitHub Actions · VS Code · Linux
 
 *Technologies listed reflect project work and ongoing learning; proficiency and runtime verification vary by project.*
+
+---
+
+## On my workbench
+
+<p align="right">
+  <img src="./assets/workbench-scene.svg" width="250" alt="Animated SJAH coding workbench with monitor, coffee and plant">
+</p>
+
+- **Building:** AI applications, agent workflows and research tooling.
+- **Researching:** RAG robustness, LLM routing and sustainable AI infrastructure.
+- **Improving:** reproducible experiments, backend systems and full-stack engineering.
 
 ---
 
@@ -150,7 +168,7 @@ St. Joseph's College of Arts & Science (Autonomous), India
 
 ---
 
-## GitHub Activity
+## GitHub Activity <img src="./assets/pulse.svg" width="30" height="30" alt="" />
 
 <p align="center">
   <img src="./profile/github-stats.svg" alt="Shaik Jouzia Afreen H GitHub statistics">
