@@ -197,8 +197,14 @@ I want my profile to show both sides of my work: **research questions tested car
 
 ---
 
-<p align="center"><sub>Handwritten signature</sub></p>
+<p align="center"><strong>Thank you for visiting!</strong></p>
 
 <p align="center">
-  <img src="./assets/jouzia-signature.html" width="260" alt="Shaik Jouzia Afreen H handwritten signature">
+  <a href="https://jouzia.github.io/jouzia/assets/jouzia-signature.html">
+    <strong>Watch my animated handwritten sign-off ↗</strong>
+  </a>
 </p>
+
+<p align="center"><sub>Creative resources · <a href="https://www.freepik.com/">Freepik</a></sub></p>
+
+<p align="center"><sub>Personal branding · SJAH</sub></p>
