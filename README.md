@@ -194,3 +194,11 @@ I want my profile to show both sides of my work: **research questions tested car
 <p align="center"><strong>Open to internships, research conversations, collaborations, and applied AI engineering opportunities.</strong></p>
 
 <p align="center"><sub>Built with curiosity · evaluated with care · improved through iteration.</sub></p>
+
+---
+
+<p align="center"><sub>Handwritten signature</sub></p>
+
+<p align="center">
+  <img src="./assets/jouzia-signature.svg" width="260" alt="Shaik Jouzia Afreen H handwritten signature">
+</p>
