@@ -4,9 +4,11 @@
   <img src="./assets/github-banner.gif" width="100%" alt="Shaik Jouzia Afreen H animated profile banner">
 </p>
 
+<p align="right"><img src="./assets/sjah-emblem.webp" width="104" alt="Original SJAH gold monogram brand emblem"></p>
+
 <h1 align="center">Shaik Jouzia Afreen H <img src="./assets/spark.svg" width="32" height="32" alt="" /></h1> 
 
-<p align="center"><strong>BCA Student · Applied AI Research · Software Engineering</strong></p>
+<p align="center"><strong>AI Engineer · Applied AI Research · Software Engineering</strong></p>
 <p align="center">
   <a href="https://github.com/jouzia">
     <img alt="Applied AI research. Building useful systems. Measuring what matters." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3200&pause=1000&color=60A5FA&center=true&vCenter=true&width=760&height=42&lines=Applied+AI+research.;Building+useful+systems.;Measuring+what+matters." />
@@ -137,6 +139,18 @@ A Next.js experiment focused on component-based web development and modern UI im
 
 ---
 
+## Interactive Widget Lab
+
+<p align="center">
+  <a href="https://portfolio-sjha.vercel.app/#profile-lab">
+    <img src="./assets/profile-widgets.svg" width="100%" alt="SJAH interactive profile widget dashboard preview">
+  </a>
+</p>
+
+<p align="center"><strong><a href="https://portfolio-sjha.vercel.app/#profile-lab">OPEN THE SJAH WIDGET LAB ↗</a></strong></p>
+
+The portfolio's widget lab brings together animated profile details, a live public GitHub dashboard, recent activity, a public-activity histogram, a skill dock, a QR contact pass, and clearly labelled connection slots for Spotify, WakaTime, RSS, and weather. Integrations that need account access are not presented as live until connected.
+
 ## On my workbench
 
 <p align="right">
@@ -200,6 +214,8 @@ Question → Hypothesis → Experiment → Measure → Audit → Improve
 I want my profile to show both sides of my work: **research questions tested carefully** and **software projects built iteratively**. I aim to make the evidence, limitations, and current status clear enough for collaborators, researchers, and recruiters to evaluate.
 
 ---
+
+<p align="right"><img src="./assets/sjah-emblem.webp" width="72" alt="SJAH brand emblem"></p>
 
 ## Connect
 
