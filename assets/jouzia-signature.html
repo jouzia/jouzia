@@ -21,10 +21,10 @@ const TAB=[[0.0,0.0],[15.0,0.0],[30.1,0.033],[45.1,0.033],[60.1,0.067],[75.2,0.0
 const vis=t=>{t/=SLOW;if(t<=0)return 0;if(t>=TAB[TAB.length-1][1])return L;let i=1;while(TAB[i][1]<t)i++;const a=TAB[i-1],b=TAB[i],k=(t-a[1])/((b[1]-a[1])||1);return (a[0]+(b[0]-a[0])*k)/SL*L};
 mp.style.strokeDasharray=L;let raf,t0;
 function show(v){mp.style.strokeDashoffset=L-v}
-function play(){cancelAnimationFrame(raf);sig.classList.remove('done');document.getElementById('dots').classList.remove('done');document.querySelector('small').style.opacity=0;show(0);t0=null;
+function play(){clearTimeout(loopTimer);cancelAnimationFrame(raf);sig.classList.remove('done');document.getElementById('dots').classList.remove('done');document.querySelector('small').style.opacity=0;show(0);t0=null;
  if(matchMedia('(prefers-reduced-motion: reduce)').matches){show(L);end();return}
  raf=requestAnimationFrame(function f(t){t0=t0||t+500;const e=(t-t0)/1000;show(vis(e));if(e<TT)raf=requestAnimationFrame(f);else{show(L);end()}})}
-function end(){document.getElementById('dots').classList.add('done');sig.classList.add('done');document.querySelector('small').style.opacity=1}
+let loopTimer;function end(){document.getElementById('dots').classList.add('done');sig.classList.add('done');document.querySelector('small').style.opacity=1;if(!matchMedia('(prefers-reduced-motion: reduce)').matches)loopTimer=setTimeout(play,1800)}
 document.getElementById('dots').classList.remove('done');
 document.body.addEventListener('click',play);addEventListener('keydown',e=>{if(e.key==='r'||e.key==='R'||e.key==='Enter')play()});play();
 </script></body></html>
