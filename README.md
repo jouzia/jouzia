@@ -151,6 +151,8 @@ A Next.js experiment focused on component-based web development and modern UI im
 
 The portfolio's widget lab brings together animated profile details, a live public GitHub dashboard, recent activity, a public-activity histogram, a skill dock, a QR contact pass, and clearly labelled connection slots for Spotify, WakaTime, RSS, and weather. Integrations that need account access are not presented as live until connected.
 
+**Widget collection:** Pixel Companion · Now Playing Deck · Developer Status Pass · Themed Skill Dock · Manifesto Banner · Hero Corner Sticker · Animated Runway Strip · Mini Bento Tile · Mechanical Keycap Rig · Split-Flap Departure Board · Hex Skill Radar · QR Pass · Live GitHub Stats · Coding Rhythm Histogram · Blog RSS · City Weather · WakaTime · Spotify · Contribution Snake · 3D Contribution Skyline · Commit Streak Flame · Live Activity Log.
+
 ## On my workbench
 
 <p align="right">
