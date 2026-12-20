@@ -18,13 +18,8 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v5
 
-      - name: Generate GitHub Stats
-        uses: readme-tools/github-readme-stats-action@v1
-        with:
-          card: stats
-          options: username=jouzia&show_icons=true&hide_border=true&theme=transparent&title_color=60A5FA&icon_color=60A5FA&text_color=CBD5E1
-          path: profile/github-stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Generate public GitHub statistics
+        run: python scripts/generate-profile-stats.py
 
       - name: Generate Top Languages
         uses: readme-tools/github-readme-stats-action@v1
