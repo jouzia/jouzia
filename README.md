@@ -200,5 +200,5 @@ I want my profile to show both sides of my work: **research questions tested car
 <p align="center"><sub>Handwritten signature</sub></p>
 
 <p align="center">
-  <img src="./assets/jouzia-signature.svg" width="260" alt="Shaik Jouzia Afreen H handwritten signature">
+  <img src="./assets/jouzia-signature.html" width="260" alt="Shaik Jouzia Afreen H handwritten signature">
 </p>
