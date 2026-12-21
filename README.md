@@ -234,7 +234,3 @@ I want my profile to show both sides of my work: **research questions tested car
 ---
 
 <p align="center"><strong>Thank you for visiting!</strong></p>
-
-<p align="center"><sub>Creative resources · <a href="https://www.freepik.com/">Freepik</a></sub></p>
-
-<p align="center"><sub>Personal branding · SJAH</sub></p>
