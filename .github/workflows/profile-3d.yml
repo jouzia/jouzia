@@ -1,6 +1,10 @@
 name: Generate 3D contribution city
 
 on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "profile-3d-contrib/**"
   schedule:
     - cron: "0 18 * * *"
   workflow_dispatch:
