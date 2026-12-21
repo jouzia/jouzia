@@ -197,7 +197,7 @@ St. Joseph's College of Arts & Science (Autonomous), India
 ## Contribution City
 
 <p align="center">
-  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Animated 3D city skyline built from my GitHub contribution history">
+  <img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="Animated 3D city skyline built from my GitHub contribution history">
 </p>
 
 <p align="center"><sub>A 3D view of my public GitHub contribution activity, regenerated automatically every day.</sub></p>
